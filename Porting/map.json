@@ -20,7 +20,8 @@
     "sources": [
       "Sources/SwiftAIKlingAI/KlingAIMediaModels.swift",
       "Sources/SwiftAIKlingAI/KlingAIProvider.swift",
-      "Sources/SwiftAIKlingAI/KlingAIProviderSettings.swift"
+      "Sources/SwiftAIKlingAI/KlingAIProviderSettings.swift",
+      "Sources/SwiftAIKlingAI/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIKlingAITests/FixtureDownloadTransport.swift",

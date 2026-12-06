@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-klingai",
-  "version": "1.1.5",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.2.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/klingai 4.0.87 to 4.0.89. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/klingai 4.0.92.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-klingai",
   "upstream": [
     {
       "name": "@ai-sdk/klingai",
-      "reviewedVersion": "4.0.89",
+      "reviewedVersion": "4.0.92",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.klingAI`, `KlingAIVideoModel`, `KlingAIProviderTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.klingAI`, `KlingAIVideoModel`, `KlingAIProviderTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-3iBvwIWnGF4XDo7hKgjw9NLx5bXqIPWnOtFKxGZvOzAsfOJ1y6nelz28tbcKRObwW+gj1ggL4gQhxshqw8sANA==",
-      "sourceRef": "npm:@ai-sdk/klingai@4.0.89",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-Q81QSyDJGfxOMLaoN5qBUII85fgSy0yLRPpx3d9ypnrQLNT6mGqLJwQhTl7WGF5DiwvRblxvc3BI7EwNCP299A==",
+      "sourceRef": "npm:@ai-sdk/klingai@4.0.92",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -57,7 +57,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-klingai/Porting/map.json",
-      "sha256": "7465622dacad28a91bc10a63afc76fbe1ff7a8e568ec6c7dc13004ebaf59b893"
+      "sha256": "a5ffd4d2a6403c43865470b4ca2daa72b1d36f71fb09642368cce687a00db981"
     },
     {
       "canonicalPath": "Packages/swift-ai-klingai/README.md",
@@ -69,11 +69,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-klingai/Sources/SwiftAIKlingAI/KlingAIProvider.swift",
-      "sha256": "5601c5b5eb84b55f312868567fc3590d9784c63320941983b77fed726324597f"
+      "sha256": "36d94515e42a79a024fd97c2742c67157a76c294d3f1844f0d0726c05a7d1e18"
     },
     {
       "canonicalPath": "Packages/swift-ai-klingai/Sources/SwiftAIKlingAI/KlingAIProviderSettings.swift",
       "sha256": "8616ad287e21f41ff36e6c4f18ae8d9d4662bc35018f005fd5d1a4db9a98a3a2"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-klingai/Sources/SwiftAIKlingAI/PublishedModelCapabilities.swift",
+      "sha256": "772ae0b98d31a5935a51d13aed2119e499de38eec1a1b08e0066018eb9e754c2"
     },
     {
       "canonicalPath": "Packages/swift-ai-klingai/Tests/SwiftAIKlingAITests/FixtureDownloadTransport.swift",
@@ -81,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-klingai/Tests/SwiftAIKlingAITests/KlingAIProviderTests.swift",
-      "sha256": "39d81277ea742bbb8b48c0207e43faeceb16f888f826a7fab89f30c5e06fdc78"
+      "sha256": "67f4040e8a0af16f7efcf70f14434595278caaedff3cff10ac0cf299e897531b"
     },
     {
       "canonicalPath": "Packages/swift-ai-klingai/Tests/SwiftAIKlingAITests/TestSupport.swift",
