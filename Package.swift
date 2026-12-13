@@ -10,11 +10,11 @@ let package = Package(
         .library(name: "SwiftAIKlingAI", targets: ["SwiftAIKlingAI"])
     ],
     dependencies: [
-        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.9.0")
+        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.10.0")
     ],
     targets: [
         .target(name: "SwiftAIKlingAI", dependencies: [.product(name: "SwiftAIProvider", package: "swift-ai-core"), .product(name: "SwiftAITransport", package: "swift-ai-core"), .product(name: "SwiftAIProviderUtilities", package: "swift-ai-core")]),
-        .testTarget(name: "SwiftAIKlingAITests", dependencies: ["SwiftAIKlingAI", .product(name: "SwiftAIProvider", package: "swift-ai-core"), .product(name: "SwiftAITransport", package: "swift-ai-core"), .product(name: "SwiftAIProviderUtilities", package: "swift-ai-core"), .product(name: "SwiftAI", package: "swift-ai-core")])
+        .testTarget(name: "SwiftAIKlingAITests", dependencies: ["SwiftAIKlingAI", .product(name: "SwiftAIProvider", package: "swift-ai-core"), .product(name: "SwiftAITransport", package: "swift-ai-core"), .product(name: "SwiftAIProviderUtilities", package: "swift-ai-core"), .product(name: "SwiftAI", package: "swift-ai-core")], resources: [.process("Fixtures")])
     ],
     swiftLanguageModes: [.v6]
 )

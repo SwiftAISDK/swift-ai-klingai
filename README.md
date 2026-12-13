@@ -1,5 +1,5 @@
 <!-- Generated distribution; edit the canonical repository. -->
-# swift-ai-klingai 1.2.0
+# swift-ai-klingai 1.3.0
 
 Independent Swift-native port of Vercel AI SDK. Source and upstream dispositions are in PROVENANCE.json and Porting/.
 
@@ -8,7 +8,7 @@ Independent Swift-native port of Vercel AI SDK. Source and upstream dispositions
 Add this package to your SwiftPM dependencies:
 
 ```swift
-.package(url: "https://github.com/SwiftAISDK/swift-ai-klingai.git", from: "1.2.0")
+.package(url: "https://github.com/SwiftAISDK/swift-ai-klingai.git", from: "1.3.0")
 ```
 
 Products: `SwiftAIKlingAI`.
@@ -18,7 +18,7 @@ Contribute and report issues in the canonical SwiftAISDK repository.
 
 # Kling AI for Swift
 
-`SwiftAIKlingAI` adds Kling AI to [SwiftAISDK](https://github.com/SwiftAISDK/SwiftAISDK), an independent Swift port of the Vercel AI SDK. It ports `@ai-sdk/klingai` and supports video generation.
+`SwiftAIKlingAI` adds Kling AI to [SwiftAISDK](https://github.com/SwiftAISDK/SwiftAISDK), an independent Swift port of the Vercel AI SDK. It ports `@ai-sdk/klingai` and supports Kling 4 image and video generation and legacy video models.
 
 Provider guide with models, options, streaming and errors:
 

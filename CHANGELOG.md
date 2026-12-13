@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.0
+## 1.3.0
 
-- Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/klingai 4.0.92.
-  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0.
+- Generate Kling 4 images and videos with references, keyframes and Omni inputs. Preserve billing, output groups and video durations.
+  Compatibility: Requires core 1.10.0 for per-file reference IDs. Use an API key for version 4. Access and secret key pairs still work with older video models.

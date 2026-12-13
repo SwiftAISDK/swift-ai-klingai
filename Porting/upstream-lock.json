@@ -3,19 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/klingai",
-      "reviewedVersion": "4.0.92",
+      "reviewedVersion": "4.0.96",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.klingAI`, `KlingAIVideoModel`, `KlingAIProviderTests.swift`, `MediaStatusRedirectUpstreamTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "KlingAIV4Tests.swift, KlingAIProviderTests.swift and Packages/swift-ai-klingai/Porting/upstream-tests.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-Q81QSyDJGfxOMLaoN5qBUII85fgSy0yLRPpx3d9ypnrQLNT6mGqLJwQhTl7WGF5DiwvRblxvc3BI7EwNCP299A==",
-      "sourceRef": "npm:@ai-sdk/klingai@4.0.92",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-B1Hcq8SLEeATZyC0IeG3zObMzW6yH6MimJTdXvuTVStoTV4f9o5KObF/H8yNK6PcKLzE/iZ/cd+nAGuySyISWw==",
+      "sourceRef": "npm:@ai-sdk/klingai@4.0.96",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
+        "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Kling 4 image and video generation with key-only authentication, task queries, input routing, validated downloads, billing and usage. Preserve legacy video passthrough."
     }
   ]
 }

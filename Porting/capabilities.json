@@ -8,6 +8,7 @@
       "AIProviders.klingAI"
     ],
     "capabilities": [
+      "image",
       "video"
     ],
     "files": false,
@@ -15,17 +16,17 @@
     "credentials": [
       {
         "env": "KLINGAI_API_KEY",
-        "description": "API key sent as a bearer token. Required unless passed in settings or a legacy key pair is used."
+        "description": "Bearer token for image and video requests. Required for Kling 4 and later."
       },
       {
         "env": "KLINGAI_ACCESS_KEY",
-        "description": "Legacy access key; used with KLINGAI_SECRET_KEY to sign a JWT when no API key is set."
+        "description": "Access key for legacy video models only. Pair with KLINGAI_SECRET_KEY."
       },
       {
         "env": "KLINGAI_SECRET_KEY",
         "description": "Legacy secret key paired with KLINGAI_ACCESS_KEY."
       }
     ],
-    "notes": "Kling video generation: text-to-video, image-to-video, multi-image reference video and motion control, selected by the model ID suffix. Jobs are polled until the MP4 URL is ready."
+    "notes": "Kling Image 4.0 with reference files and series output, Kling 4 video with keyframes and Omni inputs, and legacy suffix-based video and motion control. Version 4 requires an API key."
   }
 ]
