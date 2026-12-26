@@ -27,6 +27,6 @@
         "description": "Legacy secret key paired with KLINGAI_ACCESS_KEY."
       }
     ],
-    "notes": "Kling Image 4.0 with reference files and series output, Kling 4 video with keyframes and Omni inputs, and legacy suffix-based video and motion control. Version 4 requires an API key."
+    "notes": "Kling Image 4.0 with reference files and series output, Kling 4 video with keyframes and Omni inputs, Kling 4.5 Preview with draft rendering, and legacy suffix-based video and motion control. Version 4 requires an API key."
   }
 ]
